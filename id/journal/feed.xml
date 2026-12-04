@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/id/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/id/journal/"/>
 <id>https://bottledmarbles.ipe.rest/id/journal/</id>
-<updated>2026-11-26T15:15:00+09:00</updated>
+<updated>2026-12-04T13:20:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Enam tutup untuk botol yang sama</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/id/journal/six-bottle-caps/"/>
+<id>https://bottledmarbles.ipe.rest/id/journal/six-bottle-caps/</id>
+<published>2026-12-04T13:20:00+09:00</published>
+<updated>2026-12-04T13:20:00+09:00</updated>
+<summary>Tutup gabus tersedia sejak awal. Lima tutup lainnya terbuka seiring bertambahnya bintang yang kamu kumpulkan.</summary>
+</entry>
 <entry>
 <title>Bagikan level dengan kode</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/id/journal/share-a-level-by-code/"/>
