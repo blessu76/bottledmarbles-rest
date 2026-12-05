@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/pt-BR/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/"/>
 <id>https://bottledmarbles.ipe.rest/pt-BR/journal/</id>
-<updated>2026-12-04T13:20:00+09:00</updated>
+<updated>2026-12-05T17:54:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Dois movimentos de folga no Desafio perfeito</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/two-moves-of-room/"/>
+<id>https://bottledmarbles.ipe.rest/pt-BR/journal/two-moves-of-room/</id>
+<published>2026-12-05T17:54:00+09:00</published>
+<updated>2026-12-05T17:54:00+09:00</updated>
+<summary>O Desafio perfeito permite dois movimentos além da solução mais curta e tem um registro próprio.</summary>
+</entry>
 <entry>
 <title>Seis tampas para a mesma garrafa</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/six-bottle-caps/"/>

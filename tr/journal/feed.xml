@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/tr/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/tr/journal/"/>
 <id>https://bottledmarbles.ipe.rest/tr/journal/</id>
-<updated>2026-12-04T13:20:00+09:00</updated>
+<updated>2026-12-05T17:54:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Mükemmel Meydan Okuma’da iki hamlelik pay</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/tr/journal/two-moves-of-room/"/>
+<id>https://bottledmarbles.ipe.rest/tr/journal/two-moves-of-room/</id>
+<published>2026-12-05T17:54:00+09:00</published>
+<updated>2026-12-05T17:54:00+09:00</updated>
+<summary>Mükemmel Meydan Okuma, en kısa çözüme iki hamle ekler ve sonucu ayrı kaydeder.</summary>
+</entry>
 <entry>
 <title>Aynı şişeye altı farklı kapak</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/tr/journal/six-bottle-caps/"/>
