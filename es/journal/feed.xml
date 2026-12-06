@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/es/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/"/>
 <id>https://bottledmarbles.ipe.rest/es/journal/</id>
-<updated>2026-12-05T17:54:00+09:00</updated>
+<updated>2026-12-06T13:22:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Cómo trazamos la curva hasta el nivel 300</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/the-curve-to-300/"/>
+<id>https://bottledmarbles.ipe.rest/es/journal/the-curve-to-300/</id>
+<published>2026-12-06T13:22:00+09:00</published>
+<updated>2026-12-06T13:22:00+09:00</updated>
+<summary>Conservamos los primeros 150 tableros y ajustamos los 150 siguientes según la longitud de la solución más corta.</summary>
+</entry>
 <entry>
 <title>Dos movimientos de margen en el Reto perfecto</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/two-moves-of-room/"/>

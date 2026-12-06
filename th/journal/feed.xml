@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/th/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/"/>
 <id>https://bottledmarbles.ipe.rest/th/journal/</id>
-<updated>2026-12-05T17:54:00+09:00</updated>
+<updated>2026-12-06T13:22:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>ปรับระดับความยากไปจนถึงด่าน 300</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/the-curve-to-300/"/>
+<id>https://bottledmarbles.ipe.rest/th/journal/the-curve-to-300/</id>
+<published>2026-12-06T13:22:00+09:00</published>
+<updated>2026-12-06T13:22:00+09:00</updated>
+<summary>เราเก็บกระดาน 150 ด่านแรกไว้ แล้วปรับอีก 150 ด่านตามจำนวนตาของวิธีแก้ที่สั้นที่สุด</summary>
+</entry>
 <entry>
 <title>เผื่ออีกสองตาในโหมดท้าทายสมบูรณ์แบบ</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/two-moves-of-room/"/>

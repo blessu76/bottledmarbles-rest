@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/"/>
 <id>https://bottledmarbles.ipe.rest/zh-Hant/journal/</id>
-<updated>2026-12-05T17:54:00+09:00</updated>
+<updated>2026-12-06T13:22:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>調整到第 300 關的難度曲線</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/the-curve-to-300/"/>
+<id>https://bottledmarbles.ipe.rest/zh-Hant/journal/the-curve-to-300/</id>
+<published>2026-12-06T13:22:00+09:00</published>
+<updated>2026-12-06T13:22:00+09:00</updated>
+<summary>我們保留前 150 關的配置，用最短解法的步數調整後面 150 關。</summary>
+</entry>
 <entry>
 <title>完美挑戰多給的兩步</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/two-moves-of-room/"/>

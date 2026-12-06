@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/de/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/"/>
 <id>https://bottledmarbles.ipe.rest/de/journal/</id>
-<updated>2026-12-05T17:54:00+09:00</updated>
+<updated>2026-12-06T13:22:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Wie die Kurve bis Level 300 ansteigt</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/the-curve-to-300/"/>
+<id>https://bottledmarbles.ipe.rest/de/journal/the-curve-to-300/</id>
+<published>2026-12-06T13:22:00+09:00</published>
+<updated>2026-12-06T13:22:00+09:00</updated>
+<summary>Die ersten 150 Startaufstellungen blieben erhalten. Die nächsten 150 stimmten wir anhand der kürzesten Lösungen ab.</summary>
+</entry>
 <entry>
 <title>Zwei Züge Spielraum in der Perfekt-Challenge</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/two-moves-of-room/"/>
