@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/pt-BR/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/"/>
 <id>https://bottledmarbles.ipe.rest/pt-BR/journal/</id>
-<updated>2026-12-06T13:22:00+09:00</updated>
+<updated>2026-12-07T12:22:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>O que entra no total de movimentos</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/what-the-move-total-counts/"/>
+<id>https://bottledmarbles.ipe.rest/pt-BR/journal/what-the-move-total-counts/</id>
+<published>2026-12-07T12:22:00+09:00</published>
+<updated>2026-12-07T12:22:00+09:00</updated>
+<summary>O app soma o menor número de movimentos que você fez sem ajuda em cada nível normal. O ranking foi configurado para dar prioridade aos totais menores.</summary>
+</entry>
 <entry>
 <title>Como ajustamos a curva até a fase 300</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/the-curve-to-300/"/>

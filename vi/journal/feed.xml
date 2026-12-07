@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/vi/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/vi/journal/"/>
 <id>https://bottledmarbles.ipe.rest/vi/journal/</id>
-<updated>2026-12-06T13:22:00+09:00</updated>
+<updated>2026-12-07T12:22:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Bảng xếp hạng tổng số nước đi tính những gì?</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/vi/journal/what-the-move-total-counts/"/>
+<id>https://bottledmarbles.ipe.rest/vi/journal/what-the-move-total-counts/</id>
+<published>2026-12-07T12:22:00+09:00</published>
+<updated>2026-12-07T12:22:00+09:00</updated>
+<summary>Ứng dụng cộng số nước đi ít nhất khi bạn hoàn thành từng màn thường mà không dùng trợ giúp. Bảng xếp hạng được thiết lập để tổng càng thấp thì hạng càng cao.</summary>
+</entry>
 <entry>
 <title>Điều chỉnh độ khó đến màn 300</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/vi/journal/the-curve-to-300/"/>

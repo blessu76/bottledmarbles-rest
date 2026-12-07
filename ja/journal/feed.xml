@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/ja/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/"/>
 <id>https://bottledmarbles.ipe.rest/ja/journal/</id>
-<updated>2026-12-06T13:22:00+09:00</updated>
+<updated>2026-12-07T12:22:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>合計手数のランキングに載る記録</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/what-the-move-total-counts/"/>
+<id>https://bottledmarbles.ipe.rest/ja/journal/what-the-move-total-counts/</id>
+<published>2026-12-07T12:22:00+09:00</published>
+<updated>2026-12-07T12:22:00+09:00</updated>
+<summary>アプリは、通常レベルごとに助けなしでクリアしたときの最少手数を足します。合計が少ない記録ほど上位になる設定です。</summary>
+</entry>
 <entry>
 <title>レベル300までの難しさを整える</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/the-curve-to-300/"/>

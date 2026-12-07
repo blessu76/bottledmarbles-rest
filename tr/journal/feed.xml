@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/tr/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/tr/journal/"/>
 <id>https://bottledmarbles.ipe.rest/tr/journal/</id>
-<updated>2026-12-06T13:22:00+09:00</updated>
+<updated>2026-12-07T12:22:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Toplam hamle sayısına neler giriyor?</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/tr/journal/what-the-move-total-counts/"/>
+<id>https://bottledmarbles.ipe.rest/tr/journal/what-the-move-total-counts/</id>
+<published>2026-12-07T12:22:00+09:00</published>
+<updated>2026-12-07T12:22:00+09:00</updated>
+<summary>Uygulama, her normal bölümde yardım almadan yaptığın en az hamle sayılarını toplar. Sıralamada daha düşük toplamlar öne çıkacak şekilde ayarlanmıştır.</summary>
+</entry>
 <entry>
 <title>300. bölüme kadar zorluk eğrisi</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/tr/journal/the-curve-to-300/"/>
