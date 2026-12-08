@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/th/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/"/>
 <id>https://bottledmarbles.ipe.rest/th/journal/</id>
-<updated>2026-12-07T12:22:00+09:00</updated>
+<updated>2026-12-08T16:38:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>เลือกภาษาในแอป</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/choose-the-app-language/"/>
+<id>https://bottledmarbles.ipe.rest/th/journal/choose-the-app-language/</id>
+<published>2026-12-08T16:38:00+09:00</published>
+<updated>2026-12-08T16:38:00+09:00</updated>
+<summary>แอปใช้ภาษาตามลำดับที่คุณตั้งไว้ในอุปกรณ์ เมื่อเลือกภาษาอื่นในการตั้งค่า แอปจะเปลี่ยนให้ทันที</summary>
+</entry>
 <entry>
 <title>อันดับจำนวนก้าวรวมคิดอย่างไร</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/what-the-move-total-counts/"/>

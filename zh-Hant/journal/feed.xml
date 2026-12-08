@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/"/>
 <id>https://bottledmarbles.ipe.rest/zh-Hant/journal/</id>
-<updated>2026-12-07T12:22:00+09:00</updated>
+<updated>2026-12-08T16:38:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>在 App 裡選擇語言</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/choose-the-app-language/"/>
+<id>https://bottledmarbles.ipe.rest/zh-Hant/journal/choose-the-app-language/</id>
+<published>2026-12-08T16:38:00+09:00</published>
+<updated>2026-12-08T16:38:00+09:00</updated>
+<summary>App 會依照裝置的語言偏好啟動。你可以在設定裡選另一種語言，畫面會立即切換。</summary>
+</entry>
 <entry>
 <title>總步數排行榜計入哪些紀錄</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/what-the-move-total-counts/"/>
