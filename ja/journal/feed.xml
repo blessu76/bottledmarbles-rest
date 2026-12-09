@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/ja/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/"/>
 <id>https://bottledmarbles.ipe.rest/ja/journal/</id>
-<updated>2026-12-08T16:38:00+09:00</updated>
+<updated>2026-12-09T13:38:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>アプリで読むリリースノート</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/release-notes-in-the-app/"/>
+<id>https://bottledmarbles.ipe.rest/ja/journal/release-notes-in-the-app/</id>
+<published>2026-12-09T13:38:00+09:00</published>
+<updated>2026-12-09T13:38:00+09:00</updated>
+<summary>設定から、アプリに収録されたビルドごとの変更点を読めます。</summary>
+</entry>
 <entry>
 <title>アプリの言語を選ぶ</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/choose-the-app-language/"/>

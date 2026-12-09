@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/de/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/"/>
 <id>https://bottledmarbles.ipe.rest/de/journal/</id>
-<updated>2026-12-08T16:38:00+09:00</updated>
+<updated>2026-12-09T13:38:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Versionshinweise in der App</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/release-notes-in-the-app/"/>
+<id>https://bottledmarbles.ipe.rest/de/journal/release-notes-in-the-app/</id>
+<published>2026-12-09T13:38:00+09:00</published>
+<updated>2026-12-09T13:38:00+09:00</updated>
+<summary>In den Einstellungen kannst du nachlesen, was sich in den enthaltenen Builds geändert hat.</summary>
+</entry>
 <entry>
 <title>Die Sprache der App wählen</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/choose-the-app-language/"/>
