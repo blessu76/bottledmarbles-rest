@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/ja/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/"/>
 <id>https://bottledmarbles.ipe.rest/ja/journal/</id>
-<updated>2026-12-09T13:38:00+09:00</updated>
+<updated>2026-12-10T16:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>ビー玉の色と背景を別々に選ぶ</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/marbles-and-backgrounds/"/>
+<id>https://bottledmarbles.ipe.rest/ja/journal/marbles-and-backgrounds/</id>
+<published>2026-12-10T16:23:00+09:00</published>
+<updated>2026-12-10T16:23:00+09:00</updated>
+<summary>設定でビー玉の配色と背景を好きな組み合わせにできます。</summary>
+</entry>
 <entry>
 <title>アプリで読むリリースノート</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/release-notes-in-the-app/"/>
