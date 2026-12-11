@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/journal/"/>
 <id>https://bottledmarbles.ipe.rest/journal/</id>
-<updated>2026-12-10T16:23:00+09:00</updated>
+<updated>2026-12-11T12:08:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Making room for the bottles</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/journal/making-room-for-bottles/"/>
+<id>https://bottledmarbles.ipe.rest/journal/making-room-for-bottles/</id>
+<published>2026-12-11T12:08:00+09:00</published>
+<updated>2026-12-11T12:08:00+09:00</updated>
+<summary>The board uses the space it has to choose how many bottles to put in a row.</summary>
+</entry>
 <entry>
 <title>Marble colors and backgrounds</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/journal/marbles-and-backgrounds/"/>

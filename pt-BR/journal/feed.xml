@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/pt-BR/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/"/>
 <id>https://bottledmarbles.ipe.rest/pt-BR/journal/</id>
-<updated>2026-12-10T16:23:00+09:00</updated>
+<updated>2026-12-11T12:08:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Como abrimos espaço para as garrafas</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/making-room-for-bottles/"/>
+<id>https://bottledmarbles.ipe.rest/pt-BR/journal/making-room-for-bottles/</id>
+<published>2026-12-11T12:08:00+09:00</published>
+<updated>2026-12-11T12:08:00+09:00</updated>
+<summary>O tabuleiro usa o espaço disponível para decidir quantas garrafas vão em cada fileira.</summary>
+</entry>
 <entry>
 <title>Cores das bolinhas e fundos</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/marbles-and-backgrounds/"/>

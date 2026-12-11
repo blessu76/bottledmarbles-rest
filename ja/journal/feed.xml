@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/ja/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/"/>
 <id>https://bottledmarbles.ipe.rest/ja/journal/</id>
-<updated>2026-12-10T16:23:00+09:00</updated>
+<updated>2026-12-11T12:08:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>ボトルを並べる場所をつくる</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/making-room-for-bottles/"/>
+<id>https://bottledmarbles.ipe.rest/ja/journal/making-room-for-bottles/</id>
+<published>2026-12-11T12:08:00+09:00</published>
+<updated>2026-12-11T12:08:00+09:00</updated>
+<summary>盤面に使える広さに合わせて、一列に置くボトルの数を決めます。</summary>
+</entry>
 <entry>
 <title>ビー玉の色と背景を別々に選ぶ</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/marbles-and-backgrounds/"/>

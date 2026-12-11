@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/fr/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/fr/journal/"/>
 <id>https://bottledmarbles.ipe.rest/fr/journal/</id>
-<updated>2026-12-10T16:23:00+09:00</updated>
+<updated>2026-12-11T12:08:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Faire de la place aux bouteilles</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/fr/journal/making-room-for-bottles/"/>
+<id>https://bottledmarbles.ipe.rest/fr/journal/making-room-for-bottles/</id>
+<published>2026-12-11T12:08:00+09:00</published>
+<updated>2026-12-11T12:08:00+09:00</updated>
+<summary>Le plateau tient compte de la place disponible pour décider combien de bouteilles mettre sur une rangée.</summary>
+</entry>
 <entry>
 <title>Couleurs des billes et arrière-plans</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/fr/journal/marbles-and-backgrounds/"/>

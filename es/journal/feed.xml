@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/es/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/"/>
 <id>https://bottledmarbles.ipe.rest/es/journal/</id>
-<updated>2026-12-10T16:23:00+09:00</updated>
+<updated>2026-12-11T12:08:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Cómo hacemos sitio para las botellas</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/making-room-for-bottles/"/>
+<id>https://bottledmarbles.ipe.rest/es/journal/making-room-for-bottles/</id>
+<published>2026-12-11T12:08:00+09:00</published>
+<updated>2026-12-11T12:08:00+09:00</updated>
+<summary>El tablero usa el espacio disponible para decidir cuántas botellas caben en cada fila.</summary>
+</entry>
 <entry>
 <title>Colores de canicas y fondos</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/marbles-and-backgrounds/"/>
