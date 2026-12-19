@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/de/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/"/>
 <id>https://bottledmarbles.ipe.rest/de/journal/</id>
-<updated>2026-12-11T12:08:00+09:00</updated>
+<updated>2026-12-19T16:06:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Eine Pause mitten im Rätsel</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/pause-and-keep-playing/"/>
+<id>https://bottledmarbles.ipe.rest/de/journal/pause-and-keep-playing/</id>
+<published>2026-12-19T16:06:00+09:00</published>
+<updated>2026-12-19T16:06:00+09:00</updated>
+<summary>Über das Pausenmenü kannst du die Einstellungen öffnen und zum selben Spielfeld zurückkehren.</summary>
+</entry>
 <entry>
 <title>Wie die Flaschen Platz finden</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/making-room-for-bottles/"/>

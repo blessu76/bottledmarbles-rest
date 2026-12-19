@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/ja/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/"/>
 <id>https://bottledmarbles.ipe.rest/ja/journal/</id>
-<updated>2026-12-11T12:08:00+09:00</updated>
+<updated>2026-12-19T16:06:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>盤面を離れずにひと休み</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/pause-and-keep-playing/"/>
+<id>https://bottledmarbles.ipe.rest/ja/journal/pause-and-keep-playing/</id>
+<published>2026-12-19T16:06:00+09:00</published>
+<updated>2026-12-19T16:06:00+09:00</updated>
+<summary>一時停止メニューから設定を開いても、同じ盤面に戻れます。</summary>
+</entry>
 <entry>
 <title>ボトルを並べる場所をつくる</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/making-room-for-bottles/"/>
