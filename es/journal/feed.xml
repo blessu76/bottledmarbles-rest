@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/es/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/"/>
 <id>https://bottledmarbles.ipe.rest/es/journal/</id>
-<updated>2026-12-19T16:06:00+09:00</updated>
+<updated>2026-12-20T12:21:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Encontrar tu sitio en la lista de niveles</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/finding-your-level/"/>
+<id>https://bottledmarbles.ipe.rest/es/journal/finding-your-level/</id>
+<published>2026-12-20T12:21:00+09:00</published>
+<updated>2026-12-20T12:21:00+09:00</updated>
+<summary>La lista se abre en la página del nivel más avanzado al que puedes jugar.</summary>
+</entry>
 <entry>
 <title>Una pausa sin salir del puzle</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/pause-and-keep-playing/"/>
