@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/"/>
 <id>https://bottledmarbles.ipe.rest/zh-Hant/journal/</id>
-<updated>2026-12-20T12:21:00+09:00</updated>
+<updated>2026-12-21T17:36:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>螢幕閱讀器會讀出哪些瓶子資訊</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/what-the-screen-reader-reads/"/>
+<id>https://bottledmarbles.ipe.rest/zh-Hant/journal/what-the-screen-reader-reads/</id>
+<published>2026-12-21T17:36:00+09:00</published>
+<updated>2026-12-21T17:36:00+09:00</updated>
+<summary>每個瓶子都有標籤，標示編號、彈珠數量和最上方彈珠的顏色。</summary>
+</entry>
 <entry>
 <title>在關卡列表找到目前的進度</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/finding-your-level/"/>
