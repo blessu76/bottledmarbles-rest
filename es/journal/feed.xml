@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/es/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/"/>
 <id>https://bottledmarbles.ipe.rest/es/journal/</id>
-<updated>2026-12-21T17:36:00+09:00</updated>
+<updated>2026-12-22T16:07:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Antes de la pantalla de inicio</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/before-the-home-screen/"/>
+<id>https://bottledmarbles.ipe.rest/es/journal/before-the-home-screen/</id>
+<published>2026-12-22T16:07:00+09:00</published>
+<updated>2026-12-22T16:07:00+09:00</updated>
+<summary>Al abrir la aplicación aparece una breve animación del logotipo. Puedes saltarla con un toque.</summary>
+</entry>
 <entry>
 <title>Qué lee el lector de pantalla en el tablero</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/what-the-screen-reader-reads/"/>

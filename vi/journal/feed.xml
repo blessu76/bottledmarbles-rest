@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/vi/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/vi/journal/"/>
 <id>https://bottledmarbles.ipe.rest/vi/journal/</id>
-<updated>2026-12-21T17:36:00+09:00</updated>
+<updated>2026-12-22T16:07:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Trước khi vào màn hình chính</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/vi/journal/before-the-home-screen/"/>
+<id>https://bottledmarbles.ipe.rest/vi/journal/before-the-home-screen/</id>
+<published>2026-12-22T16:07:00+09:00</published>
+<updated>2026-12-22T16:07:00+09:00</updated>
+<summary>Khi mở ứng dụng, bạn sẽ thấy một đoạn hoạt ảnh ngắn của biểu trưng. Chạm vào màn hình để bỏ qua.</summary>
+</entry>
 <entry>
 <title>Trình đọc màn hình cho bạn biết gì về bàn chơi?</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/vi/journal/what-the-screen-reader-reads/"/>
