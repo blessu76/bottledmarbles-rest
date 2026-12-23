@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/pt-BR/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/"/>
 <id>https://bottledmarbles.ipe.rest/pt-BR/journal/</id>
-<updated>2026-12-22T16:07:00+09:00</updated>
+<updated>2026-12-23T15:22:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Quando uma bolinha se ajeita no novo lugar</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/a-marble-settles-into-place/"/>
+<id>https://bottledmarbles.ipe.rest/pt-BR/journal/a-marble-settles-into-place/</id>
+<published>2026-12-23T15:22:00+09:00</published>
+<updated>2026-12-23T15:22:00+09:00</updated>
+<summary>As bolinhas que chegam a uma garrafa aparecem pequenas no novo lugar e logo voltam ao tamanho normal.</summary>
+</entry>
 <entry>
 <title>Antes da tela inicial</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/before-the-home-screen/"/>
