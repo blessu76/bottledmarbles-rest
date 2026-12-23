@@ -3,6 +3,7 @@ title: O desafio de hoje vem da data
 date: 2026-12-25
 time: 00:00
 summary: O desafio diário escolhe a fase só pela data do calendário, então o mesmo dia dá o mesmo quebra-cabeça.
+copy_review: iris 2026-12-24
 ---
 O desafio diário da tela inicial parte da data do calendário do seu aparelho, não do relógio. Pegamos ano, mês e dia, misturamos com um embaralhado fixo e levamos o resultado a uma fase dentro do intervalo que você já desbloqueou. A mesma data sempre dá a mesma fase, em qualquer aparelho, desde que os arquivos de fases coincidam. A hora do dia não entra na conta.
 

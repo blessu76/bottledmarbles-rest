@@ -3,6 +3,7 @@ title: Un code court pour un niveau
 date: 2026-12-27
 time: 00:00
 summary: Partagez un niveau avec un code court et ouvrez celui d'un ami grâce au code qu'il vous donne.
+copy_review: iris 2026-12-24
 ---
 Chaque niveau peut être partagé sous forme de code court. Le code porte la version du fichier de niveaux, le numéro du niveau et une valeur de contrôle de cette grille, et rien sur vous. Nous le construisons à partir de la disposition même du niveau : deux personnes qui envoient le même niveau obtiennent le même code, et un code prévu pour un autre fichier de niveaux est refusé plutôt qu'ouvert comme la mauvaise grille.
 

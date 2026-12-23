@@ -3,6 +3,7 @@ title: Kode pendek untuk satu level
 date: 2026-12-27
 time: 00:00
 summary: Bagikan level lewat kode pendek, dan buka level teman dari kode yang ia berikan.
+copy_review: iris 2026-12-24
 ---
 Level mana pun bisa dibagikan sebagai kode pendek. Kode itu membawa versi berkas level, nomor level, dan nilai pemeriksa papan tersebut, dan tidak membawa apa pun tentangmu. Kami menyusunnya dari susunan level itu sendiri, jadi dua orang yang mengirim level sama menghasilkan kode sama, dan kode untuk berkas level lain ditolak, bukan dibuka sebagai papan yang salah.
 

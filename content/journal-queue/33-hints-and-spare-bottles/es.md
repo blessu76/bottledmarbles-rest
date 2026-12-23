@@ -3,6 +3,7 @@ title: Pistas y la botella extra
 date: 2026-12-30
 time: 00:00
 summary: Una pista gratis por ronda y una botella extra gratis por nivel, y el desbloqueo completo levanta ambos límites.
+copy_review: iris 2026-12-24
 ---
 Cuando te quedas atascado, el botón de pista señala un movimiento siguiente. Tienes una pista gratis por ronda, y usar una pista marca esa partida como asistida. La botella extra da más sitio al tablero: la primera botella adicional de un nivel es gratis, y cada una después cuesta una canica. Un nivel admite como mucho tres botellas extra. Deshacer y reiniciar son siempre gratis y sin límite.
 

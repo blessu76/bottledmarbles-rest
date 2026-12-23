@@ -3,6 +3,7 @@ title: Bugünün meydan okuması tarihten gelir
 date: 2026-12-25
 time: 00:00
 summary: Günlük meydan okuma bölümü yalnızca takvim tarihinden seçer, aynı gün aynı tahtayı verir.
+copy_review: iris 2026-12-24
 ---
 Ana ekrandaki günlük meydan okuma saatten değil, cihazının takvim tarihinden yola çıkar. Yıl, ay ve günü alıp sabit bir yöntemle karıştırır, sonucu açtığın aralıktaki bir bölüme eşleriz. Aynı tarih her cihazda aynı bölümü verir, yeter ki bölüm dosyaları aynı olsun. Günün hangi saati olduğu hesaba katılmaz.
 

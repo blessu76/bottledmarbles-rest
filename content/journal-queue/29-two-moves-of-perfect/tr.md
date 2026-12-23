@@ -3,6 +3,7 @@ title: Mükemmel Meydan Okuma'nın iki hamle payı
 date: 2026-12-26
 time: 00:00
 summary: Mükemmel Meydan Okuma en kısa çözüme iki hamle ekler ve sonucu ayrı tutar.
+copy_review: iris 2026-12-24
 ---
 Mükemmel Meydan Okuma'da daha önce açtığın bir bölümü seçersin. Hamle sınırı, bilinen en kısa çözüme iki eklenmiş hâlidir: on hamlelik bir bölüm on ikiye kadar izin verir. Sınıra geldiğinde tahta hâlâ çözülmediyse deneme orada biter. Deneme sürerken ipucu, geri al ve yedek şişe kullanılamaz; yolu kendin bulmalısın.
 

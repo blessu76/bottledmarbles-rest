@@ -3,6 +3,7 @@ title: Um código curto para uma fase
 date: 2026-12-27
 time: 00:00
 summary: Compartilhe uma fase com um código curto e abra a fase de um amigo com o código que ele mandar.
+copy_review: iris 2026-12-24
 ---
 Qualquer fase pode ser compartilhada com um código curto. O código leva a versão do arquivo de fases, o número da fase e um valor de conferência daquele tabuleiro, e nada sobre você. Nós o construímos a partir da própria disposição da fase, então duas pessoas que enviam a mesma fase chegam ao mesmo código, e um código feito para outro arquivo de fases é recusado em vez de abrir o quebra-cabeça errado.
 

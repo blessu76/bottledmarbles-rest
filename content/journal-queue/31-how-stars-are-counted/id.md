@@ -3,6 +3,7 @@ title: Bagaimana bintang dihitung
 date: 2026-12-28
 time: 00:00
 summary: Satu level memberi tiga bintang pada solusi terpendek, dua sampai seperempat lebih, dan satu untuk tuntasan lain.
+copy_review: iris 2026-12-24
 ---
 Tiap level dinilai sampai tiga bintang, dan penilaiannya hanya dari langkah yang kamu pakai dibandingkan solusi terpendek yang diketahui. Selesaikan dengan langkah paling sedikit dan kamu dapat tiga bintang. Pakai sampai seperempat lebih, dibulatkan ke atas, dan kamu dapat dua. Tuntasan lain dapat satu. Kalau solusi terpendek sebuah level tidak tercatat, tuntasan tetap dihitung satu bintang.
 

@@ -3,6 +3,7 @@ title: Cómo se cuentan las estrellas
 date: 2026-12-28
 time: 00:00
 summary: Un nivel da tres estrellas con la solución más corta, dos hasta un cuarto más, y una por cualquier otro final.
+copy_review: iris 2026-12-24
 ---
 Cada nivel se puntúa sobre tres estrellas, y la nota sale solo de los movimientos que usaste frente a la solución más corta conocida. Termina en el menor número de movimientos y ganas tres estrellas. Usa hasta un cuarto más, redondeado hacia arriba, y ganas dos. Cualquier otro final gana una. Si no tenemos registrada una solución más corta para un nivel, un final sigue contando como una estrella.
 

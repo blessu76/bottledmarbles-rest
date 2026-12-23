@@ -3,6 +3,7 @@ title: Comment les étoiles sont comptées
 date: 2026-12-28
 time: 00:00
 summary: Un niveau donne trois étoiles à la solution la plus courte, deux jusqu'à un quart de plus, et une pour toute autre réussite.
+copy_review: iris 2026-12-24
 ---
 Chaque niveau est noté sur trois étoiles, et la note vient uniquement des coups utilisés face à la solution la plus courte connue. Terminez en un minimum de coups et vous gagnez trois étoiles. Allez jusqu'à un quart de plus, arrondi au supérieur, et vous en gagnez deux. Toute autre réussite en donne une. Si nous n'avons pas de solution la plus courte enregistrée pour un niveau, une réussite compte quand même pour une étoile.
 

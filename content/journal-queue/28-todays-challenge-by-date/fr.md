@@ -3,6 +3,7 @@ title: Le défi du jour vient de la date
 date: 2026-12-25
 time: 00:00
 summary: Le défi quotidien choisit son niveau à partir de la seule date du calendrier : le même jour donne la même grille.
+copy_review: iris 2026-12-24
 ---
 Le défi quotidien de l'écran d'accueil part de la date du calendrier de votre appareil, pas de l'horloge. Nous prenons l'année, le mois et le jour, nous les mélangeons selon une méthode fixe et nous ramenons le résultat à un niveau de la plage que vous avez débloquée. La même date donne toujours le même niveau, sur n'importe quel appareil, tant que les fichiers de niveaux correspondent. L'heure de la journée n'entre pas en compte.
 
