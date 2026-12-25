@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/id/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/id/journal/"/>
 <id>https://bottledmarbles.ipe.rest/id/journal/</id>
-<updated>2026-12-23T15:22:00+09:00</updated>
+<updated>2026-12-25T12:37:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Daftar pencapaian</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/id/journal/the-achievements-list/"/>
+<id>https://bottledmarbles.ipe.rest/id/journal/the-achievements-list/</id>
+<published>2026-12-25T12:37:00+09:00</published>
+<updated>2026-12-25T12:37:00+09:00</updated>
+<summary>Enam belas pencapaian, 455 poin, dan apa yang diminta masing-masing.</summary>
+</entry>
 <entry>
 <title>Saat kelereng tiba di tempat baru</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/id/journal/a-marble-settles-into-place/"/>

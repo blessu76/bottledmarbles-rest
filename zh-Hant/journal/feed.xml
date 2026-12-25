@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/"/>
 <id>https://bottledmarbles.ipe.rest/zh-Hant/journal/</id>
-<updated>2026-12-23T15:22:00+09:00</updated>
+<updated>2026-12-25T12:37:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>成就清單</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/the-achievements-list/"/>
+<id>https://bottledmarbles.ipe.rest/zh-Hant/journal/the-achievements-list/</id>
+<published>2026-12-25T12:37:00+09:00</published>
+<updated>2026-12-25T12:37:00+09:00</updated>
+<summary>十六項成就、共 455 分，以及每一項要求你做什麼。</summary>
+</entry>
 <entry>
 <title>當彈珠移到新位置</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/a-marble-settles-into-place/"/>
