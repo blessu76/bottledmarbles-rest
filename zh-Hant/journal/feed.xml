@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/"/>
 <id>https://bottledmarbles.ipe.rest/zh-Hant/journal/</id>
-<updated>2026-12-25T12:37:00+09:00</updated>
+<updated>2026-12-26T14:07:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>今天的挑戰來自日期</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/todays-challenge-by-date/"/>
+<id>https://bottledmarbles.ipe.rest/zh-Hant/journal/todays-challenge-by-date/</id>
+<published>2026-12-26T14:07:00+09:00</published>
+<updated>2026-12-26T14:07:00+09:00</updated>
+<summary>每日挑戰只用曆法日期挑選關卡，所以同一天就是同一盤。</summary>
+</entry>
 <entry>
 <title>成就清單</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/the-achievements-list/"/>
