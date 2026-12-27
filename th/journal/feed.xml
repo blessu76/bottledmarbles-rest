@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/th/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/"/>
 <id>https://bottledmarbles.ipe.rest/th/journal/</id>
-<updated>2026-12-26T14:07:00+09:00</updated>
+<updated>2026-12-27T13:37:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>สองก้าวเผื่อของโหมดท้าทายเพอร์เฟกต์</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/two-moves-of-perfect/"/>
+<id>https://bottledmarbles.ipe.rest/th/journal/two-moves-of-perfect/</id>
+<published>2026-12-27T13:37:00+09:00</published>
+<updated>2026-12-27T13:37:00+09:00</updated>
+<summary>โหมดท้าทายเพอร์เฟกต์ให้ทางแก้สั้นที่สุดบวกอีกสองก้าว และบันทึกผลแยกไว้ต่างหาก</summary>
+</entry>
 <entry>
 <title>ภารกิจวันนี้มาจากวันที่</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/todays-challenge-by-date/"/>
