@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/de/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/"/>
 <id>https://bottledmarbles.ipe.rest/de/journal/</id>
-<updated>2026-12-27T13:37:00+09:00</updated>
+<updated>2026-12-28T16:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Ein kurzer Code für ein Level</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/a-code-for-one-level/"/>
+<id>https://bottledmarbles.ipe.rest/de/journal/a-code-for-one-level/</id>
+<published>2026-12-28T16:23:00+09:00</published>
+<updated>2026-12-28T16:23:00+09:00</updated>
+<summary>Teile ein Level als kurzen Code und öffne das Level eines Freundes mit dem Code, den du bekommst.</summary>
+</entry>
 <entry>
 <title>Zwei Züge Spielraum in der Perfekt-Herausforderung</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/two-moves-of-perfect/"/>

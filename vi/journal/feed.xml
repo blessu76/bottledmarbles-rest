@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/vi/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/vi/journal/"/>
 <id>https://bottledmarbles.ipe.rest/vi/journal/</id>
-<updated>2026-12-27T13:37:00+09:00</updated>
+<updated>2026-12-28T16:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Một mã ngắn cho một màn</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/vi/journal/a-code-for-one-level/"/>
+<id>https://bottledmarbles.ipe.rest/vi/journal/a-code-for-one-level/</id>
+<published>2026-12-28T16:23:00+09:00</published>
+<updated>2026-12-28T16:23:00+09:00</updated>
+<summary>Chia sẻ một màn bằng mã ngắn, rồi mở màn của bạn bè bằng mã họ đưa.</summary>
+</entry>
 <entry>
 <title>Hai bước dư của Thử thách Hoàn hảo</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/vi/journal/two-moves-of-perfect/"/>

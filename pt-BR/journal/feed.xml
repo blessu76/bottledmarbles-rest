@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/pt-BR/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/"/>
 <id>https://bottledmarbles.ipe.rest/pt-BR/journal/</id>
-<updated>2026-12-27T13:37:00+09:00</updated>
+<updated>2026-12-28T16:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Um código curto para uma fase</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/a-code-for-one-level/"/>
+<id>https://bottledmarbles.ipe.rest/pt-BR/journal/a-code-for-one-level/</id>
+<published>2026-12-28T16:23:00+09:00</published>
+<updated>2026-12-28T16:23:00+09:00</updated>
+<summary>Compartilhe uma fase com um código curto e abra a fase de um amigo com o código que ele mandar.</summary>
+</entry>
 <entry>
 <title>As duas jogadas de folga do Desafio Perfeito</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/pt-BR/journal/two-moves-of-perfect/"/>
