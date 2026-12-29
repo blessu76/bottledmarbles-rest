@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/th/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/"/>
 <id>https://bottledmarbles.ipe.rest/th/journal/</id>
-<updated>2026-12-28T16:23:00+09:00</updated>
+<updated>2026-12-29T13:08:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>นับดาวอย่างไร</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/how-stars-are-counted/"/>
+<id>https://bottledmarbles.ipe.rest/th/journal/how-stars-are-counted/</id>
+<published>2026-12-29T13:08:00+09:00</published>
+<updated>2026-12-29T13:08:00+09:00</updated>
+<summary>ทางแก้สั้นที่สุดได้สามดาว ใช้เพิ่มไม่เกินหนึ่งในสี่ได้สองดาว และการผ่านแบบอื่นได้หนึ่งดาว</summary>
+</entry>
 <entry>
 <title>รหัสสั้น ๆ สำหรับหนึ่งด่าน</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/a-code-for-one-level/"/>

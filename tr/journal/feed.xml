@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/tr/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/tr/journal/"/>
 <id>https://bottledmarbles.ipe.rest/tr/journal/</id>
-<updated>2026-12-28T16:23:00+09:00</updated>
+<updated>2026-12-29T13:08:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Yıldızlar nasıl sayılır</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/tr/journal/how-stars-are-counted/"/>
+<id>https://bottledmarbles.ipe.rest/tr/journal/how-stars-are-counted/</id>
+<published>2026-12-29T13:08:00+09:00</published>
+<updated>2026-12-29T13:08:00+09:00</updated>
+<summary>En kısa çözümde üç yıldız, onun dörtte biri kadar fazlasında iki, diğer tüm bitişlerde bir yıldız.</summary>
+</entry>
 <entry>
 <title>Tek bir bölüm için kısa bir kod</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/tr/journal/a-code-for-one-level/"/>
