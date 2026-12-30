@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/ja/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/"/>
 <id>https://bottledmarbles.ipe.rest/ja/journal/</id>
-<updated>2026-12-29T13:08:00+09:00</updated>
+<updated>2026-12-30T14:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>音はコードで作ります</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/sounds-made-in-code/"/>
+<id>https://bottledmarbles.ipe.rest/ja/journal/sounds-made-in-code/</id>
+<published>2026-12-30T14:23:00+09:00</published>
+<updated>2026-12-30T14:23:00+09:00</updated>
+<summary>効果音はすべて短い音として合成するので、ライセンスやダウンロードが要る音声ファイルはありません。</summary>
+</entry>
 <entry>
 <title>星はどう数えるか</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/ja/journal/how-stars-are-counted/"/>

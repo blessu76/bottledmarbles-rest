@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/es/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/"/>
 <id>https://bottledmarbles.ipe.rest/es/journal/</id>
-<updated>2026-12-29T13:08:00+09:00</updated>
+<updated>2026-12-30T14:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Los sonidos se hacen en código</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/sounds-made-in-code/"/>
+<id>https://bottledmarbles.ipe.rest/es/journal/sounds-made-in-code/</id>
+<published>2026-12-30T14:23:00+09:00</published>
+<updated>2026-12-30T14:23:00+09:00</updated>
+<summary>Cada efecto se sintetiza como un tono corto, así que no hay archivos de sonido que licenciar ni descargar.</summary>
+</entry>
 <entry>
 <title>Cómo se cuentan las estrellas</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/es/journal/how-stars-are-counted/"/>
