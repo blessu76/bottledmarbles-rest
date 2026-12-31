@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/fr/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/fr/journal/"/>
 <id>https://bottledmarbles.ipe.rest/fr/journal/</id>
-<updated>2026-12-30T14:23:00+09:00</updated>
+<updated>2026-12-31T15:38:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Les indices et la bouteille supplémentaire</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/fr/journal/hints-and-spare-bottles/"/>
+<id>https://bottledmarbles.ipe.rest/fr/journal/hints-and-spare-bottles/</id>
+<published>2026-12-31T15:38:00+09:00</published>
+<updated>2026-12-31T15:38:00+09:00</updated>
+<summary>Avec « Tout débloquer », les indices sont illimités. La première bouteille supplémentaire reste gratuite. La deuxième et la troisième coûtent une bille chacune.</summary>
+</entry>
 <entry>
 <title>Les sons sont faits dans le code</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/fr/journal/sounds-made-in-code/"/>
