@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/"/>
 <id>https://bottledmarbles.ipe.rest/zh-Hant/journal/</id>
-<updated>2026-12-31T15:38:00+09:00</updated>
+<updated>2027-01-01T13:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>前兩步，留下一個空瓶</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/one-bottle-left-empty/"/>
+<id>https://bottledmarbles.ipe.rest/zh-Hant/journal/one-bottle-left-empty/</id>
+<published>2027-01-01T13:23:00+09:00</published>
+<updated>2027-01-01T13:23:00+09:00</updated>
+<summary>在第 1 關，只要兩步就能把三顆同色彈珠放進同一瓶，還能留一個空瓶。</summary>
+</entry>
 <entry>
 <title>提示與備用瓶子</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/zh-Hant/journal/hints-and-spare-bottles/"/>

@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/journal/"/>
 <id>https://bottledmarbles.ipe.rest/journal/</id>
-<updated>2026-12-31T15:38:00+09:00</updated>
+<updated>2027-01-01T13:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Keeping one bottle empty</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/journal/one-bottle-left-empty/"/>
+<id>https://bottledmarbles.ipe.rest/journal/one-bottle-left-empty/</id>
+<published>2027-01-01T13:23:00+09:00</published>
+<updated>2027-01-01T13:23:00+09:00</updated>
+<summary>Two moves into level 1, you can have three matching marbles in one bottle and a whole bottle to spare.</summary>
+</entry>
 <entry>
 <title>Hints and the spare bottle</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/journal/hints-and-spare-bottles/"/>

@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/th/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/"/>
 <id>https://bottledmarbles.ipe.rest/th/journal/</id>
-<updated>2026-12-31T15:38:00+09:00</updated>
+<updated>2027-01-01T13:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>เหลือขวดว่างไว้หนึ่งใบหลังเดินสองครั้ง</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/one-bottle-left-empty/"/>
+<id>https://bottledmarbles.ipe.rest/th/journal/one-bottle-left-empty/</id>
+<published>2027-01-01T13:23:00+09:00</published>
+<updated>2027-01-01T13:23:00+09:00</updated>
+<summary>ในด่าน 1 คุณรวมลูกแก้วสีเดียวกันสามลูกไว้ในขวดเดียวได้โดยที่ยังเหลือขวดว่างอีกหนึ่งใบ</summary>
+</entry>
 <entry>
 <title>คำใบ้และขวดสำรอง</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/hints-and-spare-bottles/"/>

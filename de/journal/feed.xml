@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/de/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/"/>
 <id>https://bottledmarbles.ipe.rest/de/journal/</id>
-<updated>2026-12-31T15:38:00+09:00</updated>
+<updated>2027-01-01T13:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>Nach zwei Zügen bleibt eine Flasche leer</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/one-bottle-left-empty/"/>
+<id>https://bottledmarbles.ipe.rest/de/journal/one-bottle-left-empty/</id>
+<published>2027-01-01T13:23:00+09:00</published>
+<updated>2027-01-01T13:23:00+09:00</updated>
+<summary>In Level 1 kannst du drei gleichfarbige Murmeln in einer Flasche sammeln und trotzdem eine Flasche frei halten.</summary>
+</entry>
 <entry>
 <title>Hinweise und die Ersatzflasche</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/de/journal/hints-and-spare-bottles/"/>
