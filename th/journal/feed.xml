@@ -4,8 +4,16 @@
 <link rel="self" type="application/atom+xml" href="https://bottledmarbles.ipe.rest/th/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/"/>
 <id>https://bottledmarbles.ipe.rest/th/journal/</id>
-<updated>2027-01-01T13:23:00+09:00</updated>
+<updated>2027-01-02T14:23:00+09:00</updated>
 <author><name>ipe Studio</name></author>
+<entry>
+<title>ลูกแก้วคู่กลางย้ายได้ในครั้งเดียว</title>
+<link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/the-middle-pair/"/>
+<id>https://bottledmarbles.ipe.rest/th/journal/the-middle-pair/</id>
+<published>2027-01-02T14:23:00+09:00</published>
+<updated>2027-01-02T14:23:00+09:00</updated>
+<summary>ช่วงท้ายด่าน 4 ขวดสุดท้ายที่ต้องเทให้หมดมีลูกแก้วอยู่สี่ลูก แต่ย้ายแค่สามครั้งก็หมดขวด</summary>
+</entry>
 <entry>
 <title>เหลือขวดว่างไว้หนึ่งใบหลังเดินสองครั้ง</title>
 <link rel="alternate" type="text/html" href="https://bottledmarbles.ipe.rest/th/journal/one-bottle-left-empty/"/>
